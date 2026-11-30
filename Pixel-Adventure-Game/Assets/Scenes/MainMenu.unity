@@ -1786,8 +1786,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 32c65c525f3ebf64ba1e04b612f1602f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  movementDirection: {x: 0, y: 0.1}
-  backgroundType: 6
+  movementDirection: {x: 0, y: 0.05}
+  backgroundType: 4
   textures:
   - {fileID: 2800000, guid: 8b810c9fcc7d37e44b55d912f387a8b1, type: 3}
   - {fileID: 2800000, guid: 2629149dd912a534bbf46c1a33414644, type: 3}
