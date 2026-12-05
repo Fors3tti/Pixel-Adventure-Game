@@ -1,5 +1,6 @@
 using System.Collections;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class GameManager : MonoBehaviour
 {
@@ -64,4 +65,6 @@ public class GameManager : MonoBehaviour
 
         GameObject newObject = Instantiate(prefab, newPosition, Quaternion.identity);
     }
+
+    public void LoadTheEndScene() => SceneManager.LoadScene("TheEnd");
 }
