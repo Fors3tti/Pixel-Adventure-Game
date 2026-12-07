@@ -11,7 +11,7 @@ public class FinishPoint : MonoBehaviour
         if (player != null)
         {
             anim.SetTrigger("activate");
-            GameManager.instance.LoadTheEndScene();
+            GameManager.instance.LevelFinished();
         }
     }
 }
