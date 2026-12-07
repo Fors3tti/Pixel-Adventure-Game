@@ -3,12 +3,19 @@ using UnityEngine.SceneManagement;
 
 public class UI_Credits : MonoBehaviour
 {
+    private UI_FadeEffect fadeEffect;
     [SerializeField] private RectTransform rectT;
     [SerializeField] private float scrollSpeed = 200f;
     [SerializeField] private float offScreenPosition = 2000f;
 
     [SerializeField] private string mainMenuSceneName = "MainMenu";
     private bool creditsSkipped;
+
+    private void Awake()
+    {
+        fadeEffect = GetComponentInChildren<UI_FadeEffect>();
+        fadeEffect.ScreenFade(0, 2);
+    }
 
     private void Update()
     {
@@ -31,7 +38,9 @@ public class UI_Credits : MonoBehaviour
         }
     }
 
-    private void GoToMainMenu()
+    private void GoToMainMenu() => fadeEffect.ScreenFade(1, 1, SwitchToMenuScene);
+
+    private void SwitchToMenuScene()
     {
         SceneManager.LoadScene(mainMenuSceneName);
     }
