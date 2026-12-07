@@ -2149,7 +2149,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1054323586166412745, guid: f183db4f71edd404d88a98e223c41191, type: 3}
       propertyPath: m_Color.a
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8589677423221764632, guid: f183db4f71edd404d88a98e223c41191, type: 3}
       propertyPath: m_Pivot.x

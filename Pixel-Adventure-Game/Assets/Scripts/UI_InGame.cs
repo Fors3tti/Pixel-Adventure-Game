@@ -11,4 +11,9 @@ public class UI_InGame : MonoBehaviour
 
         fadeEffect = GetComponentInChildren<UI_FadeEffect>();
     }
+
+    private void Start()
+    {
+        fadeEffect.ScreenFade(0, 1);
+    }
 }
